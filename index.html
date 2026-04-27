@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serenity Canggu Villas — Escape to Tropical Luxury</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ======= NAVBAR ======= -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">Serenity <em>Canggu</em></span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#villas" class="nav-link">Villas</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#booking" class="nav-cta">Book Now</a>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======= HERO SECTION ======= -->
+  <section class="hero" id="home">
+    <!-- Slider Slides -->
+    <div class="hero-slides">
+      <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1537640538966-79f369143f8f?w=1920&q=80')"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1615880484746-a134be9a6ecf?w=1920&q=80')"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=1920&q=80')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <!-- Floating leaf decoration -->
+    <div class="hero-leaf hero-leaf-1">🌿</div>
+    <div class="hero-leaf hero-leaf-2">🌿</div>
+
+    <div class="hero-content">
+      <p class="hero-tagline fade-up">Canggu, Bali · Private Villas</p>
+      <h1 class="hero-title fade-up">Your Private<br /><em>Paradise in</em><br />Canggu</h1>
+      <p class="hero-sub fade-up">Immerse yourself in tropical serenity. Where lush greenery meets barefoot luxury — crafted for those who seek the extraordinary.</p>
+      <div class="hero-actions fade-up">
+        <a href="#booking" class="btn btn-gold">Book Now</a>
+        <a href="#villas" class="btn btn-outline">Explore Villas</a>
+      </div>
+    </div>
+
+    <!-- Slide dots -->
+    <div class="hero-dots">
+      <button class="dot active" data-index="0"></button>
+      <button class="dot" data-index="1"></button>
+      <button class="dot" data-index="2"></button>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ======= INTRO STRIP ======= -->
+  <section class="intro-strip">
+    <div class="strip-item reveal">
+      <span class="strip-num">12+</span>
+      <span class="strip-label">Private Villas</span>
+    </div>
+    <div class="strip-divider"></div>
+    <div class="strip-item reveal">
+      <span class="strip-num">500+</span>
+      <span class="strip-label">Happy Guests</span>
+    </div>
+    <div class="strip-divider"></div>
+    <div class="strip-item reveal">
+      <span class="strip-num">4.9★</span>
+      <span class="strip-label">Average Rating</span>
+    </div>
+    <div class="strip-divider"></div>
+    <div class="strip-item reveal">
+      <span class="strip-num">5yr</span>
+      <span class="strip-label">Luxury Experience</span>
+    </div>
+  </section>
+
+  <!-- ======= VILLAS SECTION ======= -->
+  <section class="villas section" id="villas">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Our Collection</p>
+        <h2 class="section-title">Curated <em>Villa</em> Escapes</h2>
+        <p class="section-sub">Every villa is a sanctuary — designed with Balinese soul, contemporary comfort, and total privacy.</p>
+      </div>
+
+      <div class="villa-grid">
+
+        <!-- Villa 1 -->
+        <article class="villa-card reveal">
+          <div class="villa-img-wrap">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="1 Bedroom Villa" class="villa-img" loading="lazy" />
+            <div class="villa-badge">Most Popular</div>
+            <div class="villa-hover-cta">
+              <a href="#booking" class="btn btn-gold btn-sm">Reserve Now</a>
+            </div>
+          </div>
+          <div class="villa-info">
+            <div class="villa-meta">
+              <span>🛏 1 Bedroom</span>
+              <span>🚿 1 Bath</span>
+              <span>👥 2 Guests</span>
+            </div>
+            <h3 class="villa-name">Serenity One</h3>
+            <p class="villa-desc">A romantic hideaway with a plunge pool, open-air bathroom, and curated Balinese décor. Perfect for couples.</p>
+            <div class="villa-footer">
+              <div class="villa-price"><span>From</span> $180 <em>/ night</em></div>
+              <a href="#booking" class="villa-link">Book →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Villa 2 -->
+        <article class="villa-card villa-featured reveal">
+          <div class="villa-img-wrap">
+            <img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800&q=80" alt="2 Bedroom Villa" class="villa-img" loading="lazy" />
+            <div class="villa-badge badge-gold">Editor's Choice</div>
+            <div class="villa-hover-cta">
+              <a href="#booking" class="btn btn-gold btn-sm">Reserve Now</a>
+            </div>
+          </div>
+          <div class="villa-info">
+            <div class="villa-meta">
+              <span>🛏 2 Bedrooms</span>
+              <span>🚿 2 Baths</span>
+              <span>👥 4 Guests</span>
+            </div>
+            <h3 class="villa-name">Serenity Duo</h3>
+            <p class="villa-desc">Expansive living spaces, a 12m private pool, outdoor dining pavilion, and lush rice paddy views.</p>
+            <div class="villa-footer">
+              <div class="villa-price"><span>From</span> $320 <em>/ night</em></div>
+              <a href="#booking" class="villa-link">Book →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Villa 3 -->
+        <article class="villa-card reveal">
+          <div class="villa-img-wrap">
+            <img src="https://images.unsplash.com/photo-1602343168117-bb8ffe3e2e9f?w=800&q=80" alt="Family Villa" class="villa-img" loading="lazy" />
+            <div class="villa-badge badge-green">Family Retreat</div>
+            <div class="villa-hover-cta">
+              <a href="#booking" class="btn btn-gold btn-sm">Reserve Now</a>
+            </div>
+          </div>
+          <div class="villa-info">
+            <div class="villa-meta">
+              <span>🛏 3 Bedrooms</span>
+              <span>🚿 3 Baths</span>
+              <span>👥 6 Guests</span>
+            </div>
+            <h3 class="villa-name">Serenity Grand</h3>
+            <p class="villa-desc">A sprawling family estate with a games room, cinema nook, chef's kitchen, and a 20m infinity pool.</p>
+            <div class="villa-footer">
+              <div class="villa-price"><span>From</span> $520 <em>/ night</em></div>
+              <a href="#booking" class="villa-link">Book →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= EXPERIENCE SECTION ======= -->
+  <section class="experience section" id="experience">
+    <div class="exp-bg-img" style="background-image: url('https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1920&q=80')"></div>
+    <div class="exp-overlay"></div>
+    <div class="container exp-container">
+      <div class="section-header section-header-light reveal">
+        <p class="section-tag tag-light">What Awaits You</p>
+        <h2 class="section-title title-light">The <em>Serenity</em> Experience</h2>
+        <p class="section-sub sub-light">Every detail, every moment — designed to elevate your senses.</p>
+      </div>
+
+      <div class="exp-grid">
+        <div class="exp-card reveal">
+          <div class="exp-icon">🏊</div>
+          <h3>Private Pool</h3>
+          <p>Your own infinity or plunge pool, nestled among tropical gardens. Swim at sunrise or sip cocktails at dusk.</p>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-icon">💆</div>
+          <h3>In-Villa Spa</h3>
+          <p>Traditional Balinese massage and beauty treatments delivered to your villa by certified therapists.</p>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-icon">🌅</div>
+          <h3>Sunset Views</h3>
+          <p>Catch Bali's legendary sunsets from your own terrace or rooftop — golden hour guaranteed.</p>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-icon">🍳</div>
+          <h3>Breakfast Service</h3>
+          <p>Freshly prepared Balinese and Western breakfast served poolside each morning. Bespoke menus on request.</p>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-icon">🛵</div>
+          <h3>Curated Excursions</h3>
+          <p>Surf lessons, temple tours, cooking classes, and rice field trekking — all personally arranged for you.</p>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-icon">🌺</div>
+          <h3>Floral Arrangements</h3>
+          <p>Daily fresh tropical flower decorations and Balinese ceremony setups to welcome you home.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= GALLERY SECTION ======= -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Visual Story</p>
+        <h2 class="section-title">Life at <em>Serenity</em></h2>
+        <p class="section-sub">A glimpse into your next chapter of luxury.</p>
+      </div>
+    </div>
+
+    <div class="gallery-scroll-wrapper">
+      <div class="gallery-track" id="galleryTrack">
+        <div class="gallery-item tall">
+          <img src="https://images.unsplash.com/photo-1537640538966-79f369143f8f?w=600&q=80" alt="Villa Pool" loading="lazy" />
+          <div class="gallery-caption">Private Infinity Pool</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1545239352-1de9a85b2b6f?w=600&q=80" alt="Tropical Interior" loading="lazy" />
+          <div class="gallery-caption">Open-Air Living</div>
+        </div>
+        <div class="gallery-item wide">
+          <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=800&q=80" alt="Bali Villa" loading="lazy" />
+          <div class="gallery-caption">Garden Pavilion</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1615880484746-a134be9a6ecf?w=600&q=80" alt="Luxury Bedroom" loading="lazy" />
+          <div class="gallery-caption">Canopy Bedroom</div>
+        </div>
+        <div class="gallery-item tall">
+          <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=600&q=80" alt="Sunset" loading="lazy" />
+          <div class="gallery-caption">Golden Hour Sunset</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=80" alt="Spa" loading="lazy" />
+          <div class="gallery-caption">In-Villa Spa</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Breakfast" loading="lazy" />
+          <div class="gallery-caption">Poolside Breakfast</div>
+        </div>
+        <div class="gallery-item wide">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="Rice Fields" loading="lazy" />
+          <div class="gallery-caption">Rice Field Views</div>
+        </div>
+      </div>
+    </div>
+    <div class="gallery-nav">
+      <button class="gal-btn" id="galLeft">←</button>
+      <button class="gal-btn" id="galRight">→</button>
+    </div>
+  </section>
+
+  <!-- ======= TESTIMONIALS ======= -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Guest Stories</p>
+        <h2 class="section-title">Words from Our <em>Guests</em></h2>
+      </div>
+
+      <div class="testi-slider" id="testiSlider">
+        <div class="testi-slide active">
+          <div class="testi-stars">★★★★★</div>
+          <blockquote class="testi-quote">"Absolute perfection. The villa exceeded every expectation — the pool, the staff, the sunsets. We've stayed in many luxury properties but Serenity Canggu is simply on another level."</blockquote>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Sarah M." class="testi-avatar" />
+            <div>
+              <strong>Sarah M.</strong>
+              <span>London, UK · 2 Bedroom Villa</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-slide">
+          <div class="testi-stars">★★★★★</div>
+          <blockquote class="testi-quote">"We celebrated our anniversary here and it was magical. The spa treatment, the candle-lit breakfast, the flower arrangements — every detail was thoughtful and beautiful."</blockquote>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="James & Clara" class="testi-avatar" />
+            <div>
+              <strong>James & Clara</strong>
+              <span>Sydney, AU · 1 Bedroom Villa</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-slide">
+          <div class="testi-stars">★★★★★</div>
+          <blockquote class="testi-quote">"Brought the whole family and it was the best vacation we've ever had. Kids loved the big pool, adults loved the peace. The staff treated us like royalty from day one."</blockquote>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="The Nakamura Family" class="testi-avatar" />
+            <div>
+              <strong>The Nakamura Family</strong>
+              <span>Tokyo, JP · Family Villa</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-controls">
+        <button class="testi-btn" id="testiPrev">←</button>
+        <div class="testi-dots" id="testiDots">
+          <span class="t-dot active"></span>
+          <span class="t-dot"></span>
+          <span class="t-dot"></span>
+        </div>
+        <button class="testi-btn" id="testiNext">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= BOOKING SECTION ======= -->
+  <section class="booking section" id="booking">
+    <div class="container">
+      <div class="booking-wrapper reveal">
+        <div class="booking-left">
+          <p class="section-tag">Reserve Your Stay</p>
+          <h2 class="section-title">Begin Your <em>Escape</em></h2>
+          <p class="booking-desc">Fill in your details and our concierge team will reach out within 24 hours to confirm your reservation and personalise your stay.</p>
+          <div class="booking-perks">
+            <div class="perk">✓ Free cancellation up to 30 days</div>
+            <div class="perk">✓ No hidden fees</div>
+            <div class="perk">✓ Dedicated villa host</div>
+            <div class="perk">✓ Flexible check-in</div>
+          </div>
+        </div>
+        <div class="booking-right">
+          <form class="booking-form" id="bookingForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label>Email</label>
+                <input type="email" placeholder="your@email.com" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Check-in Date</label>
+                <input type="date" required />
+              </div>
+              <div class="form-group">
+                <label>Check-out Date</label>
+                <input type="date" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Villa Type</label>
+                <select>
+                  <option value="">Select a villa</option>
+                  <option>Serenity One – 1 Bedroom</option>
+                  <option>Serenity Duo – 2 Bedrooms</option>
+                  <option>Serenity Grand – Family Villa</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Number of Guests</label>
+                <select>
+                  <option>1 Guest</option>
+                  <option>2 Guests</option>
+                  <option>3 Guests</option>
+                  <option>4 Guests</option>
+                  <option>5+ Guests</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group full">
+              <label>Special Requests</label>
+              <textarea placeholder="Honeymoon setup, dietary needs, arrival time…" rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold btn-full">Book My Stay ✦</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= LOCATION SECTION ======= -->
+  <section class="location section" id="contact">
+    <div class="container">
+      <div class="location-wrapper">
+        <div class="location-info reveal">
+          <p class="section-tag">Find Us</p>
+          <h2 class="section-title">Heart of <em>Canggu</em></h2>
+          <p class="location-desc">Nestled in the bohemian village of Canggu — just minutes from black sand beaches, world-class surf breaks, and Bali's most vibrant cafes and beach clubs.</p>
+          <div class="location-details">
+            <div class="loc-item">
+              <span class="loc-icon">📍</span>
+              <div>
+                <strong>Address</strong>
+                <p>Jl. Pantai Berawa, Canggu, Kuta Utara, Kabupaten Badung, Bali 80361</p>
+              </div>
+            </div>
+            <div class="loc-item">
+              <span class="loc-icon">✈️</span>
+              <div>
+                <strong>From Airport</strong>
+                <p>30 mins from Ngurah Rai International Airport. Free airport transfers available.</p>
+              </div>
+            </div>
+            <div class="loc-item">
+              <span class="loc-icon">📞</span>
+              <div>
+                <strong>WhatsApp Concierge</strong>
+                <p>+62 812 3456 7890 · Available 24/7</p>
+              </div>
+            </div>
+            <div class="loc-item">
+              <span class="loc-icon">📧</span>
+              <div>
+                <strong>Email</strong>
+                <p>hello@serenitycanggu.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="location-map reveal">
+          <div class="map-placeholder">
+            <img src="https://images.unsplash.com/photo-1555400038-63f5ba517a47?w=800&q=80" alt="Canggu Bali" class="map-img" loading="lazy" />
+            <div class="map-pin">
+              <span>📍</span>
+              <p>Serenity Canggu Villas</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo footer-logo">
+            <span class="logo-icon">✦</span>
+            <span class="logo-text">Serenity <em>Canggu</em></span>
+          </a>
+          <p class="footer-tagline">Escape to Tropical Luxury</p>
+          <p class="footer-desc">A private sanctuary in the heart of Bali, where every moment is crafted for the discerning traveller.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#villas">Villas</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#booking">Book Now</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Villas</h4>
+          <ul>
+            <li><a href="#villas">Serenity One</a></li>
+            <li><a href="#villas">Serenity Duo</a></li>
+            <li><a href="#villas">Serenity Grand</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Info</h4>
+          <ul>
+            <li><a href="#">House Rules</a></li>
+            <li><a href="#">Cancellation Policy</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Serenity Canggu Villas · All rights reserved · Crafted with 🌺 in Bali</p>
+    </div>
+  </footer>
+
+  <!-- Sticky Book Button -->
+  <a href="#booking" class="sticky-book" id="stickyBook">
+    <span>✦</span> Book Now
+  </a>
+
+  <!-- Success Toast -->
+  <div class="toast" id="toast">
+    <span>🌺</span> Booking request sent! Our concierge will contact you shortly.
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
